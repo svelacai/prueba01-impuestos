@@ -1,0 +1,151 @@
+{
+  "info": {
+    "_postman_id": "1c384584-e5bc-4e3a-91a4-e90d778b86b3",
+    "name": "Sistema Impuestos API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "23863354"
+  },
+  "item": [
+    {
+      "name": "1. Cargar CSV",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "/C:/Users/kdani/Desktop/Santiago/proyectos/prueba01-impuestos/ejemplo_impuestos.csv"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/impuestos/cargar",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "impuestos",
+            "cargar"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "2. Consultar por Fecha",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/impuestos/fecha/2026-01-11",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "impuestos",
+            "fecha",
+            "2026-01-11"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "3. Consolidado Horario A",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/impuestos/consolidado/A",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "impuestos",
+            "consolidado",
+            "A"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "4. Consolidado Horario N",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/impuestos/consolidado/N",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "impuestos",
+            "consolidado",
+            "N"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "5. Consultar por Sticker",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/impuestos/sticker/1095050510999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "impuestos",
+            "sticker",
+            "1095050510999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "6. Exportar Excel",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/impuestos/exportar/2025-03-10",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "impuestos",
+            "exportar",
+            "2025-03-10"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
